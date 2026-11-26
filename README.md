@@ -44,34 +44,6 @@ Story saved in MongoDB Atlas → reread, edit pictures, regenerate
 | Cover image | Hugging Face (image generation) |
 | Database | MongoDB Atlas |
 
-## Run it locally
-
-```bash
-git clone https://github.com/mohammedmafhoum/tinytales-ai.git
-cd tinytales-ai
-pip install -r requirements.txt
-```
-
-Create a `.env` file (never commit it):
-
-```
-AWS_ACCESS_KEY_ID=your_key
-AWS_SECRET_ACCESS_KEY=your_secret
-AWS_REGION=us-east-1
-MONGODB_URI=your_mongodb_atlas_uri
-HF_API_TOKEN=your_huggingface_token
-```
-
-Start the API:
-
-```bash
-uvicorn main:app --reload
-```
-
-## Screenshots
-
-_Add screenshots of the app here (picture selection, generated story, cover image)._
-
 ## My role
 
 I designed and built the whole project myself: the FastAPI backend, the AI agents, the AWS Bedrock and AWS Polly integration, the image generation, the translation, the age-based story length, and the MongoDB Atlas database (save, reread and edit stories).
